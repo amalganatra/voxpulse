@@ -1,0 +1,24 @@
+# Environment secrets
+.env
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+env/
+venv/
+ENV/
+
+# Output exports & dumps
+*.xlsx
+*.csv
+*.html
+*.log
+
+# IDE files
+.vscode/
+.idea/
