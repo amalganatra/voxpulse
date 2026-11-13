@@ -1,4 +1,8 @@
-# 🔊 Serverless Alexa & Telegram Alert Engine
+<p align="center">
+  <img src="assets/voxpulse_banner.png" alt="VOXPULSE - Autonomous Serverless Alert Engine" width="100%" style="border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.3);" />
+</p>
+
+# ⚡ VOXPULSE — Autonomous Serverless Smart-Home & Mobile Alert Engine
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white" alt="Python Version" />
@@ -9,7 +13,7 @@
   <img src="https://img.shields.io/badge/License-MIT-purple" alt="License" />
 </p>
 
-> **An autonomous, production-ready framework that pairs scheduled GitHub Actions with real-time Amazon Echo (Alexa) voice announcements and interactive Telegram messaging — with zero server maintenance and $0 hosting costs.**
+> **VOXPULSE is an autonomous, production-ready framework that pairs scheduled GitHub Actions with real-time Amazon Echo (Alexa) voice announcements and interactive Telegram messaging — with zero server maintenance and $0 hosting costs.**
 
 ---
 
