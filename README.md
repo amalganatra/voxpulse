@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/voxpulse_banner.png" alt="VOXPULSE - Autonomous Serverless Alert Engine" width="100%" style="border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.3);" />
+  <img src="assets/alexa_alert_kit_banner.jpg" alt="AlexaAlertKit - Customizable Serverless Alerts for Amazon Echo & Telegram" width="100%" style="border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.3);" />
 </p>
 
-# ⚡ VOXPULSE — Autonomous Serverless Smart-Home & Mobile Alert Engine
+# ⚡ AlexaAlertKit — Customizable Serverless Alerts for Amazon Echo & Telegram
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white" alt="Python Version" />
@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/License-GPLv3-blue" alt="License" />
 </p>
 
-> **VOXPULSE is an autonomous, production-ready framework that pairs scheduled GitHub Actions with real-time Amazon Echo (Alexa) voice announcements and interactive Telegram messaging — with zero server maintenance and $0 hosting costs.**
+> **AlexaAlertKit is an autonomous, customizable open-source framework that pairs scheduled GitHub Actions with real-time Amazon Echo (Alexa) voice announcements and interactive Telegram messaging — with zero server maintenance and $0 hosting costs.**
 
 ---
 
@@ -162,7 +162,7 @@ def get_active_alerts() -> list:
 ## 📁 Repository Structure
 
 ```text
-voxpulse/
+alexa-alert-kit/
 │
 ├── .github/
 │   └── workflows/
@@ -226,3 +226,5 @@ Zero. GitHub Actions provides 2,000 free runner minutes per month (this workflow
 
 ## 📄 License
 This project is open-source under the [GNU General Public License v3.0](LICENSE). Feel free to fork, customize, and build your own smart notification automations!
+
+*Independent open-source project; not affiliated with or endorsed by Amazon or Telegram.*
