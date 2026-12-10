@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Amazon%20Alexa-Supported-orange?logo=amazon-alexa&logoColor=white" alt="Alexa" />
   <img src="https://img.shields.io/badge/Telegram%20Bot-Interactive-blue?logo=telegram&logoColor=white" alt="Telegram" />
   <img src="https://img.shields.io/badge/Hosting%20Cost-%240%2Fmonth-success" alt="Cost" />
-  <img src="https://img.shields.io/badge/License-Apache%202.0-purple" alt="License" />
+  <img src="https://img.shields.io/badge/License-GPLv3-blue" alt="License" />
 </p>
 
 > **VOXPULSE is an autonomous, production-ready framework that pairs scheduled GitHub Actions with real-time Amazon Echo (Alexa) voice announcements and interactive Telegram messaging — with zero server maintenance and $0 hosting costs.**
@@ -225,4 +225,4 @@ Zero. GitHub Actions provides 2,000 free runner minutes per month (this workflow
 ---
 
 ## 📄 License
-This project is open-source under the [Apache 2.0 License](LICENSE). Feel free to fork, customize, and build your own smart notification automations!
+This project is open-source under the [GNU General Public License v3.0](LICENSE). Feel free to fork, customize, and build your own smart notification automations!
